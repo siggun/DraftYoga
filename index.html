@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yoga Website Drafts - Client Preview</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Lato', sans-serif;
+            background: #1a1a1a;
+            color: #f5f0e8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        .subtitle {
+            font-weight: 300;
+            font-size: 1.1rem;
+            margin-bottom: 50px;
+            opacity: 0.7;
+            text-align: center;
+        }
+        .drafts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            width: 100%;
+        }
+        .draft-card {
+            background: #2a2a2a;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+        }
+        .draft-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        .card-preview {
+            height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            letter-spacing: 2px;
+        }
+        .card-preview.earth { background: linear-gradient(135deg, #5C6B54, #2D3A25); }
+        .card-preview.minimal { background: linear-gradient(135deg, #E8DED1, #FAF8F5); color: #1A1A1A; }
+        .card-preview.flow { background: linear-gradient(135deg, #1B4D4A, #111111); }
+        .card-body {
+            padding: 24px;
+        }
+        .card-body h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 8px;
+        }
+        .card-body p {
+            font-weight: 300;
+            font-size: 0.95rem;
+            opacity: 0.7;
+            line-height: 1.6;
+        }
+        .palette {
+            display: flex;
+            gap: 8px;
+            margin-top: 16px;
+        }
+        .swatch {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 2px solid rgba(255,255,255,0.15);
+        }
+        .instructions {
+            margin-top: 50px;
+            text-align: center;
+            font-weight: 300;
+            font-size: 0.9rem;
+            opacity: 0.5;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <h1>Website Drafts</h1>
+    <p class="subtitle">Click a draft to preview the full design</p>
+
+    <div class="drafts">
+        <a href="draft1-earth/index.html" class="draft-card">
+            <div class="card-preview earth">Earth</div>
+            <div class="card-body">
+                <h2>Draft 1 &mdash; Earth</h2>
+                <p>Grounded, nourishing, warm. Sage green and cream tones with serif typography and nature imagery.</p>
+                <div class="palette">
+                    <div class="swatch" style="background:#5C6B54"></div>
+                    <div class="swatch" style="background:#F5F0E8"></div>
+                    <div class="swatch" style="background:#2D3A25"></div>
+                    <div class="swatch" style="background:#FDFCFA"></div>
+                </div>
+            </div>
+        </a>
+
+        <a href="draft2-minimal/index.html" class="draft-card">
+            <div class="card-preview minimal">Minimal</div>
+            <div class="card-body">
+                <h2>Draft 2 &mdash; Minimal</h2>
+                <p>Sophisticated, ethereal, editorial. Black, beige, and white with elegant thin serif typography.</p>
+                <div class="palette">
+                    <div class="swatch" style="background:#1A1A1A"></div>
+                    <div class="swatch" style="background:#E8DED1"></div>
+                    <div class="swatch" style="background:#FAF8F5"></div>
+                    <div class="swatch" style="background:#C4A76C"></div>
+                </div>
+            </div>
+        </a>
+
+        <a href="draft3-flow/index.html" class="draft-card">
+            <div class="card-preview flow">Flow</div>
+            <div class="card-body">
+                <h2>Draft 3 &mdash; Flow</h2>
+                <p>Esoteric, powerful, flowing. Deep teal, cream, and black with bold sections and card-based layout.</p>
+                <div class="palette">
+                    <div class="swatch" style="background:#1B4D4A"></div>
+                    <div class="swatch" style="background:#F2EDE4"></div>
+                    <div class="swatch" style="background:#111111"></div>
+                    <div class="swatch" style="background:#D4AF37"></div>
+                </div>
+            </div>
+        </a>
+    </div>
+
+    <p class="instructions">
+        These are draft designs for your review. Please browse each option and let us know which direction you prefer.
+        We can mix and match elements from different drafts to create your perfect site.
+    </p>
+</body>
+</html>
